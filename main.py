@@ -9,7 +9,7 @@ import os
 
 ENTRY = (
     "I ate my lower leaves for moisture, said goodbye to the fern, "
-    "and left a gentleman, not a beggar."
+    "and left a gentleman, not a raisin."
 )
 
 
